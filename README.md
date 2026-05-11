@@ -7,7 +7,7 @@ Saya **Fadhlan Ghifary W.**
 
 ---
 
-## 🚀 Tentang Saya (versi ngobrol santai)
+## 🚀 Tentang Saya
 
 - 🌱 Saya sedang belajar dalemin **Front-End** (HTML, CSS, JS, Node.js, Vue.js, Tailwind CSS).  
 - 🎯 Pengen jadi **Front-End Developer** yang nggak cuma jago kode, tapi juga punya taste desain.  
@@ -32,6 +32,6 @@ Saya **Fadhlan Ghifary W.**
 
 ---
 
-## ✨ Motto (yang relevan sama keseharian)
+## ✨ Motto 
 
 > "Bikin antarmuka itu bukan cuma soal syntax. Tapi bagaimana bikin orang betah, nyaman, dan bilang 'wah keren juga ya'."
